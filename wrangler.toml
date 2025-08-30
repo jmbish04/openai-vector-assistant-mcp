@@ -1,8 +1,8 @@
-name = "mcp-server-cloudflare"
+name = "openai-assistant-vectors"
 main = "src/worker.ts"
 compatibility_date = "2024-12-06"
 compatibility_flags = ["nodejs_compat"]
-account_id = "0460574641fdbb98159c98ebf593e2bd"
+
 
 # Memory and CPU limits
 limits = { cpu_ms = 50 }
